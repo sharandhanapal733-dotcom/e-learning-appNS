@@ -40,9 +40,9 @@ export const ThemeProvider = ({ children }) => {
 // Theme definitions
 export const lightTheme = {
   background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
-  cardBackground: '#ffffff',
+  cardBackground: '#18baf0ff',
   text: '#0a0101ec',
-  textSecondary: '#666666',
+  textSecondary: '#080101ff',
   border: '#e0e0e0',
   primary: '#667eea',
   primaryHover: '#5a6fd8',
